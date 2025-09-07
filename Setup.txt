@@ -1,0 +1,8 @@
+In VSCODE and Windows:
+1. Ctrl+Shift+P
+2. Python Create environment
+3. Pip or conda
+4. In pip: pip install -r requirements.txt
+5. Install Jupyter when prompted
+
+If this does not work ask a chat bot for updated instructions for your environment.
